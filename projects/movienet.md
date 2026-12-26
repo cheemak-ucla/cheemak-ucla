@@ -1,22 +1,25 @@
-# MovieNET for radial CEST MR fingerprinting
+# MovieNET for accelerated radial CEST MR fingerprinting
 
-**Status:** Public preprint, October 2026. [Read the paper](https://arxiv.org/abs/2610.23805).
+**[Public preprint, October 2026](https://arxiv.org/abs/2610.23805)** · Karandeep Cheema, Victor Murray, Ricardo Otazo and Ouri Cohen
 
-CEST MR fingerprinting estimates tissue properties from a series of MRI measurements. Accelerated acquisition reduces the available data, creating a reconstruction problem.
+I’m the first author of this study adapting MovieNET for radial CEST MR fingerprinting. The network combines information across receiver coils and measurements to reconstruct images from undersampled data. We compared the reconstructions with a locally low-rank GRASP reference.
 
-Our study adapted MovieNET to use temporal and coil information for radial CEST-MRF reconstruction, with GRASP-LLR as a reference comparison. I am the first author; the work was conducted with Victor Murray, Ricardo Otazo and Ouri Cohen.
+## Results reported in the preprint
 
-## Reported evidence
+| Measure | Reported result |
+| --- | --- |
+| Evaluation | Ten healthy volunteers, with one volunteer held out per fold |
+| Median image correlation | 0.965 |
+| Normalized root mean square error | 7.5% |
+| Whole-brain acquisition | 3 minutes |
+| Network reconstruction | 1.7 seconds for a 30-slice series |
 
-- Ten healthy volunteers; leave-one-subject-out evaluation.
-- Median image correlation of 0.965 and NRMSE of 7.5% across the held-out subjects.
-- Whole-brain acquisition in three minutes.
-- Reported reconstruction time of 1.7 seconds for a 30-slice series.
+The reconstruction time covers the network step only. The study evaluated healthy volunteers and leaves performance in patients open.
 
-These are research results from healthy volunteers. Reconstruction timing is distinct from acquisition and the complete processing workflow. The preprint does not establish clinical deployment or generalization to patients.
+## Revision in progress
 
-## Skills demonstrated
+I’m extending the evaluation from individual image frames to the full signal fingerprint at each voxel. I’m also checking which measurements contribute to coil compression and keeping repeat scans from each volunteer together in subject-level comparisons. These checks help determine whether the evaluation reflects the data available during an accelerated scan.
 
-Temporal deep learning, inverse problems, GPU reconstruction, subject-level evaluation and quantitative imaging.
+The figures above refer to the linked preprint. The follow-up work is ongoing.
 
-[Back to portfolio](../README.md)
+[AttentionNET](attentionnet.md) · [Sequence development](pulseq-ge.md) · [Back to portfolio](../README.md)

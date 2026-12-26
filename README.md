@@ -1,26 +1,31 @@
 # Karandeep Cheema
 
-**Medical imaging and scientific machine learning**
+**MRI pulse sequence development, image reconstruction and quantitative imaging**
 
-I am a Research fellow in Medical Physics at Memorial Sloan Kettering Cancer Center and earned my PhD in Bioengineering from UCLA in 2025. My work connects imaging physics, deep learning, and quantitative evaluation to accelerate MRI and recover useful information from undersampled measurements.
+I’m a research fellow in Medical Physics at Memorial Sloan Kettering Cancer Center. I earned my PhD in Bioengineering at UCLA in 2025.
 
-I am interested in research scientist and research engineer roles involving medical imaging, computational imaging, and machine learning. I am a U.S. citizen and open to relocation within the United States.
+I work on a question that connects MRI acquisition and reconstruction. When we collect fewer measurements, how much of the tissue signal can we recover? I design pulse sequences in MATLAB with Pulseq, test their timing in offline GE simulations, and build reconstruction models in PyTorch.
 
-[LinkedIn](https://www.linkedin.com/in/karandeep-cheema)
+[LinkedIn](https://www.linkedin.com/in/karandeep-cheema/) · [ORCID](https://orcid.org/0009-0007-0035-1117) · [Conference presentations](conferences.md)
 
 ## Selected research
 
-| Project | Focus | Read more |
+My current work focuses on chemical exchange saturation transfer MR fingerprinting (CEST-MRF). Each voxel has a signal pattern across a series of measurements. We use that pattern, or fingerprint, to estimate tissue properties.
+
+| Project | Research question | Status |
 | --- | --- | --- |
-| MovieNET for radial CEST MR fingerprinting | Temporal deep learning, accelerated reconstruction, subject-held-out evaluation | [Case study](projects/movienet.md) · [2026 preprint](https://arxiv.org/abs/2610.23805) |
-| Accelerated brain CEST MRI | Sampling optimization, U-Net estimation, prospective acquisition | [Case study](projects/accelerated-cest.md) · [Journal article](https://doi.org/10.1002/mrm.30269) |
+| [Pulseq and GE MRI](projects/pulseq-ge.md) | Can a radial sequence meet simulated gradient limits while preserving readout order? | Offline simulation |
+| [MovieNET](projects/movienet.md) | How well can we recover images and voxel fingerprints from fewer radial spokes? | [Preprint](https://arxiv.org/abs/2610.23805) and ongoing revision |
+| [AttentionNET](projects/attentionnet.md) | Does attention across space and time help preserve the signal changes used for tissue mapping? | Research in progress |
+| [Regional brain atlas](projects/atlas.md) | How much do tissue measurements vary across brain regions and repeat scans? | Research in progress |
+| [Accelerated brain CEST MRI](projects/accelerated-cest.md) | Which frequency offsets can we omit while retaining quantitative image detail? | [Peer-reviewed article](https://doi.org/10.1002/mrm.30269) |
 
 ## Technical background
 
-- **Machine learning:** Python, PyTorch, TensorFlow, neural networks, model evaluation.
-- **Scientific computing:** MATLAB, NumPy, SciPy, pandas, Linux and GPU research workflows.
-- **Imaging:** image reconstruction, inverse problems, quantitative MRI, parameter estimation and signal processing.
-- **Research practice:** experimental design, baseline comparison, regional analysis, reproducible evaluation and scientific communication.
+- **MRI acquisition** — pulse sequence development in MATLAB and Pulseq, offline GE simulation, gradient timing and readout checks.
+- **Reconstruction** — Python, PyTorch, TensorFlow, inverse problems, undersampled radial MRI and temporal deep learning.
+- **Quantitative imaging** — signal processing, parameter estimation, image registration, regional analysis and scan–rescan repeatability.
+- **Scientific computing** — NumPy, SciPy, pandas, Linux and GPU training and inference.
 
 ## Talks and conference abstracts
 
@@ -31,10 +36,14 @@ I am interested in research scientist and research engineer roles involving medi
 
 [Full conference record and abstract links](conferences.md)
 
-## Publications
+## Selected publications and preprint
 
 - Cheema K, Murray V, Otazo R, Cohen O. *Deep Learning Reconstruction for Accelerated Radial CEST MR Fingerprinting.* arXiv, 2026. **Preprint.** [Article](https://arxiv.org/abs/2610.23805)
 - Cheema K, Han P, Lee HL, Xie Y, Christodoulou AG, Li D. *Accelerated CEST imaging through deep learning quantification from reduced frequency offsets.* Magnetic Resonance in Medicine. 2025;93(1):301–310. First published online in 2024. [Article](https://doi.org/10.1002/mrm.30269)
 - Cheema K, et al. *Accelerated 3D qCEST of the Spine in a Porcine Model Using MR Multitasking at 3T.* NMR in Biomedicine. 2025;38(9):e70122. [Article](https://doi.org/10.1002/nbm.70122)
 
-This repository currently contains research summaries and publication links. Research software and data are not included in this release.
+## Opportunities
+
+I’m interested in research scientist and research engineer roles in medical imaging, computational imaging and machine learning. I’m a U.S. citizen and open to relocation within the United States.
+
+This portfolio contains research summaries and publication links. The research code and data remain private.
